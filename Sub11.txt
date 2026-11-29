@@ -3,6 +3,9 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
+vless://80256d6f-7cd3-4a3a-8df6-2981e52551dc@91.107.185.86:16893?security=reality&encryption=none&pbk=dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&spx=/&type=tcp&sni=play.google.com&sid=849711f2b99d1176#⚜️𝗝𝗼𝗶𝗻 ➠[Telegram:tik7net_vpn]
+vless://80256d6f-7cd3-4a3a-8df6-2981e52551dc@amz.gsmfixs.com:16893?security=reality&encryption=none&pbk=dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I&headerType=none&fp=chrome&spx=/&type=tcp&sni=play.google.com&sid=849711f2b99d1176#@V2ray_confiig
+vless://80256d6f-7cd3-4a3a-8df6-2981e52551dc@amz.gsmfixs.com:16893?security=reality&encryption=none&pbk=dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I&headerType=none&fp=chrome&spx=/&type=tcp&sni=play.google.com&sid=849711f2b99d1176#@meliproxyy
 vless://80256d6f-7cd3-4a3a-8df6-2981e52551dc@amz.gsmfixs.com:16893?security=reality&encryption=none&pbk=dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I&headerType=none&fp=chrome&spx=/&type=tcp&sni=play.google.com&sid=849711f2b99d1176#@v2ray313 کانالمون 🍐
 vless://80256d6f-7cd3-4a3a-8df6-2981e52551dc@amz.gsmfixs.com:16893?security=reality&encryption=none&pbk=dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I&headerType=none&fp=chrome&spx=/&type=tcp&sni=play.google.com&sid=849711f2b99d1176#YFZ 573 @Outline_Vpn
 vless://8038f7de-9bba-4ebd-8352-556bc7316c11@91.107.169.16:1001?security=none&encryption=none&host=reata.ir&headerType=http&type=tcp#@KAFING_2
@@ -500,6 +503,3 @@ vless://97be5ac0-dae3-43c1-aae8-3fcb7b130c59@netherlanddocjac.whooisthebest.ir:1
 vless://97be5ac0-dae3-43c1-aae8-3fcb7b130c59@netherlanddocjac.whooisthebest.ir:10000?security=reality&encryption=none&pbk=Du5pk4KuMNA1sRcSpmuoLuC0HmxDBmFljFNfUzqxKiM&headerType=none&fp=chrome&type=tcp&sni=amp-api-edge.apps.apple.com&sid=cd0a1986719e44c8#@v2ray_phoenix
 vless://97be5ac0-dae3-43c1-aae8-3fcb7b130c59@render.com:2053?mode=stream-one&security=tls&alpn=h3,h2,http/1.1&encryption=none&extra={"xPaddingBytes":"100-1000"}&insecure=0&host=Org-nether-soeiwhal-bssutudhdhese-beqhjdwter.maniyadg7shard.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=org-nether-soeiwhal-bssutudhdhese-beqhjdwter.maniyadg7shard.ir#@Capoit
 vless://97d216c9-7561-45fa-fd67-e56fde36360b@193.58.119.134:443?security=none&encryption=none&host=google.com&headerType=http&type=tcp#@KAFING_2
-vless://97daeafa-0744-38a0-9441-74d6cdb63e80@138.124.37.196:443?security=reality&encryption=none&pbk=r7gK1xDtZl5wDL59Teyw--KXacW1EjOT2mm0MdwY7gM&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=lg.hel.play2go.cloud&sid=39b7084197ed8260#@ConfigV2RayNG
-vless://97daeafa-0744-38a0-9441-74d6cdb63e80@138.124.37.196:443?security=reality&encryption=none&pbk=r7gK1xDtZl5wDL59Teyw--KXacW1EjOT2mm0MdwY7gM&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=lg.hel.play2go.cloud&sid=39b7084197ed8260#Tel-@ProxyMtAlpha🐧 6
-vless://97daeafa-0744-38a0-9441-74d6cdb63e80@138.124.37.196:443?security=reality&encryption=none&pbk=r7gK1xDtZl5wDL59Teyw--KXacW1EjOT2mm0MdwY7gM&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=lg.hel.play2go.cloud&sid=39b7084197ed8260#Tel-@ProxyMtAlpha🐧 7
