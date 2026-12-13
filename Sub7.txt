@@ -3,6 +3,8 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
+vless://2647a7d7-a909-44b4-a670-684620df1c3a@dgmhuqm87ko3p.cloudfront.net:443?security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=dgmhuqm87ko3p.cloudfront.net#@VPsave
+vless://26843758-24de-4f76-b5d0-624038e353c4@153.52.85.198:443?security=reality&encryption=none&pbk=xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4&headerType=none&type=tcp&sni=15d7fft.nl11.h1clayd.click&sid=c71118d9399fb8c2#@NexGozar | 13
 vless://26843758-24de-4f76-b5d0-624038e353c4@153.52.85.198:443?security=reality&encryption=none&pbk=xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4&headerType=none&type=tcp&sni=15d7fft.nl11.h1clayd.click&sid=c71118d9399fb8c2#@hopev2ray🤍
 vless://26843758-24de-4f76-b5d0-624038e353c4@195.206.235.72:443?security=reality&type=tcp&packetEncoding=xudp&sni=71b840t.de7.h1clayd.click&fp=chrome&sid=e572b6579ea525d4&pbk=3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE#[185271]
 vless://27302727-9dfa-4975-990e-88c7a63747cd@188.114.97.6:443?path=/?ed=2048&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=tc.amoovictor.cc.cd&fp=chrome&type=ws&allowInsecure=0&sni=tc.amoovictor.cc.cd#TEL;Father_vpn
@@ -501,5 +503,3 @@ vless://3e45751e-f658-4de4-a2da-66a2f0f18cee@tr.subscriptionservice.ir:8443?secu
 vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@147.45.213.191:443?flow=xtls-rprx-vision&security=reality&sni=folio245.illustrates.help&fp=chrome&pbk=uhcRwQcGh05zciiwy1ztguXPDYpoulyjTlq3zlJbE0Y&sid=db45c4b584b4c3d8&encryption=none&type=tcp#@VPsave
 vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@168.113.137.79:443?security=tls&sni=ledger79.illustrates.help&alpn=http/1.1&fp=chrome&type=ws&path=/api/ledger/v79-nl&encryption=none#@VPsave
 vless://3e6302a4-bdd9-4fee-93ce-300638d289d2@us2.x8lab.org:443?mode=auto&path=/api/v1/data&security=reality&encryption=none&extra={"xPaddingBytes":"100-1000"}&pbk=k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ&fp=chrome&type=xhttp&sni=s.tradingview.com&sid=c44bcdb731f12c41# telegram @mtmvpn
-vless://3e6302a4-bdd9-4fee-93ce-300638d289d2@us2.x8lab.org:443?mode=auto&path=/api/v1/data&security=reality&encryption=none&extra={"xPaddingBytes":"100-1000"}&pbk=k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ&fp=chrome&type=xhttp&sni=s.tradingview.com&sid=c44bcdb731f12c41#@V2ray_Alpha🪄 10
-vless://3e6302a4-bdd9-4fee-93ce-300638d289d2@us2.x8lab.org:443?mode=auto&path=/api/v1/data&security=reality&encryption=none&extra={"xPaddingBytes":"100-1000"}&pbk=k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ&fp=chrome&type=xhttp&sni=s.tradingview.com&sid=c44bcdb731f12c41#@meliproxyy
