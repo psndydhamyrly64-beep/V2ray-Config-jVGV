@@ -3,6 +3,10 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
+vless://81cd8b38-b317-486b-a69c-2f826a37554e@195.123.221.36:443?security=reality&encryption=none&pbk=VipZwLaadvfQx9wOY2H7YdTInaxy51QW56Bmfe2KQ24&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com&sid=946d06b6b1377d54#@meliproxyy
+vless://8210959e-a12c-b0ed-37cb-7301e8fb7479@onix.pingfoor12ms.qzz.io:5007?security=reality&encryption=none&pbk=ZJe6qPBa2m9URVCR4Ji-U25k5kT2UHWdFza0LV3d-jI&headerType=none&fp=chrome&spx=/eli9vk7a7cud&type=tcp&sni=mirror.rasanegar.com&sid=4b97c605#Channel : @Daily_Configs
+vless://8210959e-a12c-b0ed-37cb-7301e8fb7479@onix.pingfoor12ms.qzz.io:6007?security=reality&encryption=none&pbk=5xGlbnoKqc78dcszSOjhzHkHzsUMSpQm95ZjtFM9xRs&headerType=none&fp=chrome&spx=/uzq0ejg9nkm5&type=tcp&sni=mirror.rasanegar.com&sid=ffa7c33d#Channel : @Daily_Configs
+vless://8212a50b-25bf-4739-bba1-aaffb5ffc84c@194.55.189.249:40443?security=reality&encryption=none&pbk=KCbW84C8h2Ja01LS0Ro8EpLLfzMTjs11t1ldDWLd5zo&headerType=none&type=tcp&sni=deepl.com&sid=aae8#@Tarkshodeh 🇧🇿
 vless://8212a50b-25bf-4739-bba1-aaffb5ffc84c@194.55.189.249:40443?security=reality&encryption=none&pbk=KCbW84C8h2Ja01LS0Ro8EpLLfzMTjs11t1ldDWLd5zo&headerType=none&type=tcp&sni=deepl.com&sid=aae8#@v2rayng3
 vless://8212a50b-25bf-4739-bba1-aaffb5ffc84c@194.55.189.249:40443?security=reality&encryption=none&pbk=KCbW84C8h2Ja01LS0Ro8EpLLfzMTjs11t1ldDWLd5zo&headerType=none&type=tcp&sni=deepl.com&sid=aae8#Telegram:@v2rayng3
 vless://822742fa-c732-53fe-46ce-0866edb4e30c@multipanel-production-9f1b.up.railway.app:443?encryption=none&security=tls&sni=multipanel-production-9f1b.up.railway.app&fp=chrome&alpn=http/1.1&type=ws&path=/ws/822742fa-c732-53fe-46ce-0866edb4e30c&host=multipanel-production-9f1b.up.railway.app#کانال @FaultPass
@@ -499,7 +503,3 @@ vless://a1311ab3-0498-4cfd-b2c9-b5a4ba7d2999@104.16.184.194:80?encryption=none&s
 vless://a1311ab3-0498-4cfd-b2c9-b5a4ba7d2999@104.24.247.189:80?encryption=none&security=none&type=ws&host=rapid-mountain-e6a9-ppal03.rahog30057.workers.dev&path=/?ed=2560#👁Ch: @pPal03👁جوین بدید گوگولیا👁
 vless://a154bc5a-9d52-4dc1-8df3-791913b13130@Germany.traffic-tak.ir:433?security=tls&alpn=h3,h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=cdn.traffic-tak.ir&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#Telegram 👉🏼 @planB_net  • 04
 vless://a154bc5a-9d52-4dc1-8df3-791913b13130@Germany.traffic-tak.ir:433?security=tls&alpn=h3,h2,http/1.1&encryption=none&insecure=0&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=cdn.traffic-tak.ir#📢@v2ryngtn
-vless://a156ace9-6f45-4a21-8b88-5d976f6edd06@128.140.2.18:443?security=none&encryption=none&headerType=none&type=tcp&flow=xtls-rprx-vision#🔺@DemonVpn🔻
-vless://a16a3336-c9ab-489f-9b85-c973f5e2cfa4@137.220.221.179:443?security=none&encryption=none&headerType=none&type=tcp#Telegram:@v2rayng3
-vless://a18f7c2d-9e45-4b8a-af3c-1d5e7f9c8b2a@83.168.71.216:443?security=reality&encryption=none&pbk=8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho&headerType=none&fp=chrome&type=tcp&sni=ads.x5.ru&sid=2f49bccf11150ef2#@leviconfigs🪐-5
-vless://a18f7c2d-9e45-4b8a-af3c-1d5e7f9c8b2a@83.168.71.216:443?security=reality&encryption=none&pbk=8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho&host=JOIN_BEDE_TELEGRAM@leviconfigs&headerType=none&fp=chrome&type=tcp&sni=ads.x5.ru&sid=2f49bccf11150ef2#@leviconfigs🪐-23
