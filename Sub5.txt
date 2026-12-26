@@ -3,15 +3,6 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.141.106:19999#@mehrosaboran
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.169.139:19999#@ICV2RAY
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.169.139:19999#@MigMigVPNSHOP
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.169.139:19999#@VPsave
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.169.139:19999#@hex_proxy ²
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.169.139:19999#برای اتصال دائمی جوین شو🪭 TelegramID ⌲Express_freevpn 🪩
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.169.139:19999?#Channel : @Daily_Configs
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.101:19999#@ICV2RAY
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.101:19999#@MigMigVPNSHOP
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.101:19999#@VConfing
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.101:19999#@ghand_sheken
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.101:19999#@meliproxyy
@@ -503,3 +494,12 @@ vless://048e227a-ed9b-4bcc-b320-38c2e1cac1d8@login.arakphone.ir:9742?security=re
 vless://0492946ba1b9cebb15516a1136d30045@69.46.46.71:443?path=/ws/0492946ba1b9cebb15516a1136d30045&security=tls&alpn=http/1.1&encryption=none&host=net-7a9ed4-1d0d16-production.up.railway.app&fp=chrome&type=ws&sni=net-7a9ed4-1d0d16-production.up.railway.app#All Operators @MaSTeRSeRVeR1
 vless://04969b01-ac6a-4056-b5cd-852ccf45f100@104.16.63.239:80?security=none&allowInsecure=0&encryption=none&type=ws&host=netherlands.vipserver14.workers.dev&path=/?ed=2048#🇳🇱 CxrolVPN
 vless://04969b01-ac6a-4056-b5cd-852ccf45f102@104.16.63.239:80?security=none&allowInsecure=0&encryption=none&type=ws&host=netherlands.vipserver14.workers.dev&path=/?ed=2048#🇳🇱 CxrolVPN
+vless://04bceda2-98aa-4de4-bdf5-868773e552bb@166.0.132.251:443?security=reality&encryption=none&pbk=ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn.external.exit60.eclipsecore.is&sid=4d5f27a11c2c1247#@ICV2RAY
+vless://04bceda2-98aa-4de4-bdf5-868773e552bb@166.0.132.251:443?security=reality&encryption=none&pbk=ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn.external.exit60.eclipsecore.is&sid=4d5f27a11c2c1247#@MigMigVPNSHOP
+vless://04bceda2-98aa-4de4-bdf5-868773e552bb@166.0.132.251:443?security=reality&encryption=none&pbk=ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn.external.exit60.eclipsecore.is&sid=4d5f27a11c2c1247#@V2ray_confiig
+vless://04bceda2-98aa-4de4-bdf5-868773e552bb@166.0.132.251:443?security=reality&encryption=none&pbk=ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn.external.exit60.eclipsecore.is&sid=4d5f27a11c2c1247#@VPsave
+vless://04bceda2-98aa-4de4-bdf5-868773e552bb@166.0.132.251:443?security=reality&encryption=none&pbk=ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn.external.exit60.eclipsecore.is&sid=4d5f27a11c2c1247#@canfingV2rayNG
+vless://04bceda2-98aa-4de4-bdf5-868773e552bb@166.0.132.251:443?security=reality&encryption=none&pbk=ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn.external.exit60.eclipsecore.is&sid=4d5f27a11c2c1247#@meliproxyy
+vless://04bceda2-98aa-4de4-bdf5-868773e552bb@166.0.132.251:443?security=reality&encryption=none&pbk=ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn.external.exit60.eclipsecore.is&sid=4d5f27a11c2c1247#@outline_ir
+vless://04bceda2-98aa-4de4-bdf5-868773e552bb@166.0.132.251:443?security=reality&encryption=none&pbk=ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn.external.exit60.eclipsecore.is&sid=4d5f27a11c2c1247#@vpnsal
+vless://04bceda2-98aa-4de4-bdf5-868773e552bb@166.0.132.251:443?security=reality&encryption=none&pbk=ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn.external.exit60.eclipsecore.is&sid=4d5f27a11c2c1247#ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🐙
