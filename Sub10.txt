@@ -3,6 +3,9 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/barry-far/V2ray-config
 #profile-web-page-url: https://github.com/barry-far/V2ray-config
+vless://67eb6b17-7797-4ded-bf52-423c4c5f6cbd@50.117.15.225:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.foxsports.com&fp=chrome&pbk=G7bpUPFSW28-oE6ff8qZac1_apU6PiJ-GHmi7tAPDSY&sid=91af08b1ce1f&type=tcp&headerType=none#Channel : @Daily_Configs
+vless://67eb6b17-7797-4ded-bf52-423c4c5f6cbd@50.117.15.225:443?security=reality&encryption=none&pbk=G7bpUPFSW28-oE6ff8qZac1_apU6PiJ-GHmi7tAPDSY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.foxsports.com&sid=91af08b1ce1f#@NexGozar | 2
+vless://67eb6b17-7797-4ded-bf52-423c4c5f6cbd@87.239.249.137:443?security=reality&encryption=none&pbk=G7bpUPFSW28-oE6ff8qZac1_apU6PiJ-GHmi7tAPDSY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.foxsports.com&sid=91af08b1ce1f#@hopev2ray💜
 vless://67f34ab2-5c3f-4bd8-a9b2-f7f6633338a6@78.17.39.27:9443?security=reality&sni=www.cloudflare.com&fp=chrome&pbk=u_uo3UxJOOjVyAA_438Ao6Y9hnFQUgFxno_SqJWoOXE&sid=287769a7df6f6685&type=xhttp&path=/finland3-connect&mode=packet-up#🇫🇮254751 | ⚡️Telegram = t.me/SOSkeyNET
 vless://67f34ab2-5c3f-4bd8-a9b2-f7f6633338a6@78.17.39.27:9443?security=reality&sni=www.cloudflare.com&fp=chrome&pbk=u_uo3UxJOOjVyAA_438Ao6Y9hnFQUgFxno_SqJWoOXE&sid=287769a7df6f6685&type=xhttp&path=/finland3-connect&mode=packet-up#🇫🇮FI-🚀@VPNine1
 vless://686c62d9-17a7-43c9-a40a-f6747df60a9f@chatgpt.com:2096?path=/&security=tls&alpn=http/1.1&encryption=none&host=ca.adobe-connect.top&fp=chrome&type=ws&sni=ca.adobe-connect.top#@CUSTOMVPNSERVER
@@ -500,6 +503,3 @@ vless://88e0912f-a80d-5781-b0a4-62bc8d664258@65.109.209.69:9443?encryption=none&
 vless://88e79aa6-f431-4453-8dcc-652a0c747198@o685y.save-node.com:443?path=/api/se1k2rfxlsuer3ry4u6e84kl8rqp721p&security=tls&encryption=none&insecure=0&host=o685y.save-node.com&fp=chrome&type=ws&allowInsecure=0&sni=o685y.save-node.com#@Net2ray 🌟
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@82.41.188.125:443?security=reality&encryption=none&pbk=IVZ-JmJkXnYqO7wRyaQC-fia2pP0Y9gwVbcuuEc7tnA&headerType=none&type=tcp&sni=b555a3t.de17.hopnode.icu&sid=d27691e9594ce748#@NexGozar | 13
 vless://894bfb03-ccd6-46b8-bc62-42a081b3e539@91.107.252.231:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=cd6-46b8-b-de-d.pclients.de#@NexGozar | 10
-vless://894bfb03-ccd6-46b8-bc62-42a081b3e539@91.107.252.231:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=cd6-46b8-b-de-d.pclients.de#@NexGozar | 13
-vless://8975546a-375c-4966-8064-19fc0f66f30a@31.76.80.69:2083?mode=auto&path=/?@leviconfigs?ed=2048&security=reality&encryption=none&pbk=zq3gOJkXi6laNuxMohL3lr-wFOKi4Z9oG7QuMMiTDAk&fp=chrome&spx=/y52f8gp4rv1il6u&type=xhttp&sni=www.amd.com&sid=29b21343ab4d#@leviconfigs🪐-26
-vless://89eeb27d-1a8c-4d84-9ca4-75d614d19900@webshecan.webredirect.org:2083?type=tcp&security=reality&fp=chrome&pbk=TTyvgA7WXFTrzGfnc3n2thNNEcWc_GWReVsvs5Gd9D4&sni=www.theverge.com&flow=xtls-rprx-vision&sid=7f321171&spx=/#@Webshecan-mci2
